@@ -5,11 +5,13 @@
   </picture>
 </a>
 
-### The fastest way to run GitHub Actions at a fraction of the cost.
+### The fastest way to run GitHub Actions at a fraction of the cost
 
 | Reduced cost | Faster builds | Faster cache |
 | :---: | :---: | :---: |
-| up to 70% | up to 3× | up to 4× |
+| up to 72% | up to 3× | up to 4× |
+
+**Ephemeral storage encryption** · **Native VPN tunnels**
 
 ### Move your CI to Piston
 
@@ -28,16 +30,16 @@ One line in your workflow. Everything else stays the same.
 
 ### Best-in-class tracing
 
-An unmatched UX. The same GitHub job logs but with far more performance and machine metrics visibility, correlating each log line with metrics.
+The job log you know, beside CPU, memory, disk and network metrics on one clock. Each log line shows what the machine was doing.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/tracing.png">
   <img src="assets/tracing.gif" width="100%" alt="A Piston job page. As the job plays, the log line being written and the CPU, memory, disk and network charts all mark the same moment.">
 </picture>
 
-### The Secure way to do CI
+### The secure way to do CI
 
-No more complex VPNs, Bastion hosts, or insecure static IP allowlists. Install Piston Connector in your internal network, and give jobs a direct, secure tunnel to your internal network.
+No more complex VPNs, bastion hosts, or insecure static IP allowlists. Install Piston Connector in your internal network, and give jobs a direct, secure tunnel to your internal network.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/secure.png">
@@ -83,7 +85,7 @@ A network connector is a small program you run in your network, with Docker or o
 
 ### Fine-grained access by identity
 
-Jobs in your GitHub should never have full unrestricted network access. Piston Connector uses GitHub job identities to power strong, rule-based access control to every resource in your network.
+Jobs in your GitHub should never have full unrestricted network access. Piston Connector uses GitHub job identities for rule-based access control to every resource in your network.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/access.png">
@@ -99,18 +101,18 @@ Access logs of every internal network access made by your jobs with their identi
   <img src="assets/observability.gif" width="100%" alt="A connector's access logs: every connection a job made, allowed or denied, with its host, job, repository, branch, committer and the rule that decided it, filtered to one committer and then to one host.">
 </picture>
 
-### Bare-metal hardware on steroids
+### Bare-metal hardware at 5.7 GHz
 
-For performance we threw in the kitchen sink: the highest-frequency CPUs, hyper-performant NVMe disks, a 4× faster colocated GitHub cache and up to 10 Gbps network download speed.
+The highest-frequency CPUs, NVMe disks, a 4× faster GitHub cache and up to 10 Gbps network downloads.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hardware.png">
-  <img src="assets/hardware.gif" width="100%" alt="Gauges for CPU at 5.7 GHz, NVMe disk at 5 GB/s, network at 10 Gbps and a 4× faster cache, beside the same jobs timed on GitHub-hosted runners and on Piston.">
+  <img src="assets/hardware.gif" width="100%" alt="Gauges for CPU at 5.7 GHz, NVMe disk at 5 GB/s, network at 10 Gbps and a 4× faster cache, beside GitHub-hosted runners and Piston compared on disk, CPU clock, storage, cache and network.">
 </picture>
 
 ### The right size for the job
 
-Deep observability into resource percentiles during execution lets Piston suggest or auto-tune the right size for your job.
+Track utilization and duration trends across a job's run history. Let Piston auto-suggest sizes that max out speed with balanced utilization.
 
 <p align="center">
   <picture>
