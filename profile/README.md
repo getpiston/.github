@@ -9,7 +9,7 @@
 
 | Reduced cost | Faster builds | Faster cache |
 | :---: | :---: | :---: |
-| up to 72% | up to 3× | up to 4× |
+| up to 70% | up to 2.2× | up to 4× |
 
 **Ephemeral storage encryption** · **Native VPN tunnels**
 
